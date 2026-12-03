@@ -20,7 +20,7 @@ Real Samsung One UI ports fail or break Wi-Fi on this tablet's MediaTek Helio P2
 ---
 
 ## 📥 Download
-Go to the **[Releases](../../releases)** section on the right side of this page to download the latest `.img.xz` file.
+On this page the GSI its OneUI7_X306F.img.gz on this repository
 
 ---
 
