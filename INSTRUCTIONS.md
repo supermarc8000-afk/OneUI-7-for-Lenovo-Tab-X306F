@@ -18,7 +18,7 @@ A custom GSI build based on **LineageOS 19.1 (Android 12L)** specially tailored 
 ## 🚀 Installation Instructions (via `fastbootd`)
 > **Warning:** Flashing a custom GSI will wipe your user data. Back up your files and keep **Lenovo Rescue and Smart Assistant (RSA)** ready just in case.
 
-1. Download the `.img.gz` file from the **Releases** section and extract the `.img` file.
+1. Download the `.img.gz` file from the **main** section and extract the `.img` file.
 2. Reboot your tablet into bootloader mode:
    ```bash
    adb reboot bootloader
